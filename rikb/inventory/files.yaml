@@ -1,0 +1,32 @@
+revision: 9e5ccea941c591aeecab93dd4ac7c1136b2a3e85
+total: 2517
+root_landmarks:
+  - LICENSE
+  - Makefile
+  - go.mod
+file_groups:
+  - extension: .go
+    count: 782
+    kind: Go
+  - extension: .ts
+    count: 427
+    kind: TypeScript
+  - extension: .yaml
+    count: 260
+    kind: YAML
+  - extension: .sh
+    count: 146
+    kind: shell
+  - extension: .svg
+    count: 77
+    kind: SVG
+  - extension: .md
+    count: 63
+    kind: Markdown
+  - extension: .yml
+    count: 50
+    kind: YAML
+  - extension: .png
+    count: 6
+    kind: PNG
+reproduce: git ls-tree -r --name-only <revision>
