@@ -135,3 +135,6 @@ frontend/public/locales/en
 
 # Mock Service Worker (generated for development only)
 frontend/public/mockServiceWorker.js
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
